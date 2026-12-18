@@ -1,6 +1,6 @@
 # Trabajo Práctico Final — Distribución de petróleo (2026)
 
-**Autor:** Valentín Giordano (trabajo grupal junto a [Nombre de tu compañera])  
+**Autor:** Valentín Giordano (trabajo grupal junto a Yanina Alejandra Abella)  
 **Curso:** Herramientas básicas para el análisis de datos — UTN.BA Centro de e-Learning  
 **Cohorte:** 2026
 ## Objetivo
