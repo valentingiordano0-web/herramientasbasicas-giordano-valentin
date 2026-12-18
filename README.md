@@ -7,7 +7,7 @@
 Analizar la distribución de petróleo y existencias correspondientes al corte 2026 mediante un análisis exploratorio en Python y un tablero de visualización en Power BI, identificando destinos, provincias y empresas con mayor volumen.
 
 ## Enlaces y archivos
-* **Dataset fuente:** Pendiente de cargar en `./data/raw/` (o enlace oficial del dataset)
+* **Dataset fuente:** [distribucion_de_petroleo.csv](./distribucion_de_petroleo.csv)
 * **Notebook (EDA):** [TP_final.ipynb](./TP_final.ipynb) (también consultable en [nbviewer](https://nbviewer.org/) pegando la URL del repositorio)
 * **Tablero (Power BI):** [Distribucion_Petroleo_2026.pbix](./Distribucion_Petroleo_2026.pbix) y [dashboard_pagina1.png](./dashboard_pagina1.png)
 
@@ -18,6 +18,6 @@ Analizar la distribución de petróleo y existencias correspondientes al corte 2
 4. Construcción del tablero en Power BI (`.pbix`) y exportación de capturas de respaldo (`.png`).
 
 ## Fuentes bibliográficas e imágenes
-* Fuente de datos: Pendiente de completar enlace oficial del dataset (corte 2026).
+* Fuente de datos: Datos Abiertos de Energía / Secretaría de Energía de la Nación — *Distribución de petróleo y existencias a fin de mes* (corte 2026), archivo `distribucion_de_petroleo.csv` ([Portal oficial](PEGAR_AQUI_EL_LINK_OFICIAL)).
 * Capturas y gráficos del tablero: elaboración propia a partir del dataset indicado ([dashboard_pagina1.png](./dashboard_pagina1.png)).
 * Documentación de referencia: [GitHub Docs](https://docs.github.com/) y [nbviewer](https://nbviewer.org/).
