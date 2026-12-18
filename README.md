@@ -1,0 +1,24 @@
+# Trabajo Práctico Final — Distribución de petróleo (2026)
+
+**Autor:** Valentín Giordano (trabajo grupal junto a [Nombre de tu compañera])  
+**Curso:** Herramientas básicas para el análisis de datos — UTN.BA Centro de e-Learning  
+**Cohorte:** [Completar cohorte / año]
+
+## Objetivo
+Analizar la distribución de petróleo y existencias correspondientes al corte 2026 mediante un análisis exploratorio en Python y un tablero de visualización en Power BI, identificando destinos, provincias y empresas con mayor volumen.
+
+## Enlaces y archivos
+* **Dataset fuente:** [Enlace oficial o ./data/raw/](./data/raw/)
+* **Notebook (EDA):** [TP_final.ipynb](./TP_final.ipynb) (también consultable en [nbviewer](https://nbviewer.org/) pegando la URL del repositorio)
+* **Tablero (Power BI):** [Archivos y capturas](./dashboard/)
+
+## Pasos realizados
+1. Carga del archivo de distribución de petróleo y revisión inicial de columnas y tipos.
+2. Separación del flujo activo frente a existencias (`Stock`) y revisión de registros rectificados o negativos.
+3. Cálculo de concentraciones por destino, provincia y empresa, junto con visualizaciones en Python.
+4. Construcción del tablero en Power BI (`.pbix`) y exportación de capturas de respaldo (`.png`).
+
+## Fuentes bibliográficas e imágenes
+* Fuente de datos: [Completar enlace oficial del dataset].
+* Capturas y gráficos del tablero: elaboración propia a partir del dataset indicado ([./dashboard/](./dashboard/)).
+* Documentación de referencia: [GitHub Docs](https://docs.github.com/) y [nbviewer](https://nbviewer.org/).
